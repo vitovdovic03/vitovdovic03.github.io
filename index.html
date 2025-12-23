@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Vito Vdović – Portfolio</title>
+  <style>
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+iframe {
+  width: 100vw;   /* širina viewporta */
+  height: 100vh;  /* visina viewporta */
+  border: none;
+}
+  </style>
+  <script>
+const iframe = document.querySelector('iframe');
+function resizeIframe() {
+  iframe.style.height = `${window.innerHeight - document.querySelector('header').offsetHeight - document.querySelector('footer').offsetHeight}px`;
+}
+
+window.addEventListener('resize', resizeIframe);
+window.addEventListener('load', resizeIframe);
+  </script>
+</head>
+
+<body>
+  <iframe src="portfolio.pdf"></iframe>
+</body>
+</html>
